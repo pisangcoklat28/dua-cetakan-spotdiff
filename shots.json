@@ -1,0 +1,8 @@
+{
+  "shots": [
+    { "file": "1-play.jpg", "url": "?shot=play&seed=12" },
+    { "file": "2-title.jpg", "url": "?shot=title&seed=12" },
+    { "file": "3-hint.jpg", "url": "?shot=hint&seed=12" },
+    { "file": "4-complete.jpg", "url": "?shot=complete&seed=12" }
+  ]
+}
